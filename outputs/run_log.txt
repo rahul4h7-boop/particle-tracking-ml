@@ -1,0 +1,34 @@
+Simulating trajectories ...
+  train 48,000  test 16,000  OOD-noise test 8,000  (8s)
+Training gradient boosting ...
+Training 1-D CNN ...
+  epoch  1/14  loss 1.8984
+  epoch  2/14  loss 1.2238
+  epoch  3/14  loss 0.9785
+  epoch  4/14  loss 0.8901
+  epoch  5/14  loss 0.8638
+  epoch  6/14  loss 0.8092
+  epoch  7/14  loss 0.7831
+  epoch  8/14  loss 0.7672
+  epoch  9/14  loss 0.7376
+  epoch 10/14  loss 0.7067
+  epoch 11/14  loss 0.6800
+  epoch 12/14  loss 0.6563
+  epoch 13/14  loss 0.6351
+  epoch 14/14  loss 0.6225
+Permutation importance ...
+Drawing figures ...
+
+α mean absolute error (held-out fBM + CTRW):
+  MSD log-log fit        all 0.317   fBM 0.247   CTRW 0.387   noisier-than-training 0.602
+  MSD + noise fit        all 0.454   fBM 0.272   CTRW 0.636   noisier-than-training 0.646
+  Gradient boosting      all 0.154   fBM 0.139   CTRW 0.168   noisier-than-training 0.263
+  1-D CNN                all 0.161   fBM 0.152   CTRW 0.170   noisier-than-training 0.261
+  Ensemble (GB+CNN)      all 0.153   fBM 0.140   CTRW 0.166   noisier-than-training 0.258
+
+Classification (4 motion types):
+  MSD features only (logistic)   acc 0.585  macro-F1 0.576  noisier-than-training acc 0.471
+  Gradient boosting              acc 0.791  macro-F1 0.788  noisier-than-training acc 0.569
+  1-D CNN                        acc 0.753  macro-F1 0.751  noisier-than-training acc 0.573
+  Ensemble (GB+CNN)              acc 0.796  macro-F1 0.793  noisier-than-training acc 0.586
+Done in 3110s. Results -> outputs/results.json, figures -> outputs/figures/
